@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Log in to your NexBank account">
+    <title>Log In - NexBank</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-split-page">
+    <!-- Left Visual Panel -->
+    <div class="auth-split-visual">
+        <div class="visual-branding">
+            <a href="index.html" class="logo">NexBank.</a>
+        </div>
+        
+        <div class="visual-content">
+            <div class="glow-orb primary" style="top: -100px; left: -100px; width: 400px; height: 400px;"></div>
+            <div class="glow-orb secondary" style="bottom: -150px; right: -50px; width: 450px; height: 450px;"></div>
+            
+            <div class="floating-abstract glass-panel">
+                <i class="fa-solid fa-shapes" style="font-size: 4rem; color: var(--accent-primary);"></i>
+            </div>
+        </div>
+
+        <div class="visual-footer">
+            <p>Smart, secure, and intuitive digital banking designed for the modern world.</p>
+        </div>
+    </div>
+
+    <!-- Right Form Panel -->
+    <div class="auth-split-form">
+        <div class="form-wrapper">
+            <div class="auth-header-mobile">
+                <a href="index.html" class="logo">NexBank.</a>
+            </div>
+
+            <div class="auth-header">
+                <h2>Welcome Back</h2>
+                <p>Enter your details to access your account.</p>
+            </div>
+
+            <form action="#" class="auth-form" id="loginForm">
+                <div class="form-group floating">
+                    <input type="email" id="email" class="form-input floating-input" placeholder=" " required>
+                    <label for="email" class="floating-label">Email Address</label>
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                </div>
+
+                <div class="form-group floating">
+                    <input type="password" id="password" class="form-input floating-input" placeholder=" " required>
+                    <label for="password" class="floating-label">Password</label>
+                    <i class="fa-solid fa-lock input-icon"></i>
+                    <button type="button" class="password-toggle" arial-label="Toggle password visibility">
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="rememberMe">
+                        <span class="checkmark"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary auth-btn">Log In</button>
+            </form>
+
+            <div class="auth-divider">
+                <span>Or continue with</span>
+            </div>
+
+            <div class="social-login-group">
+                <button type="button" class="btn-social">
+                    <i class="fa-brands fa-google"></i>
+                </button>
+                <button type="button" class="btn-social">
+                    <i class="fa-brands fa-apple"></i>
+                </button>
+                <button type="button" class="btn-social">
+                    <i class="fa-brands fa-microsoft"></i>
+                </button>
+            </div>
+
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="signup.html">Open one</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
